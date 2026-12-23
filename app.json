@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "gh2apk RN Test",
+    "slug": "gh2apk-rn-test",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.gh2apk.rntest",
+      "versionCode": 1
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
